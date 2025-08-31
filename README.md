@@ -307,12 +307,11 @@ This is a complete e-commerce solution built for a family dhal and masala busine
 
 ## 📞 Support
 For any questions or support regarding this application:
-- Email: support@apnanywhere.com
-- Phone: +91 98765 43210
+- Email: divyadharshini19cse@gmail.com
 
 ---
 
-**Built with ❤️ for the Apn Anywhere family business**
+**Built with  for the Apn Anywhere family business**
 
 *"You can trust us" - Quality products, reliable service, family values*
 
